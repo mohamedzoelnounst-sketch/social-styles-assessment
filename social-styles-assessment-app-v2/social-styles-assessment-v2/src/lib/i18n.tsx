@@ -46,6 +46,7 @@ const en = {
   distribution: 'Style distribution', dominant: 'Dominant style', letterScores: 'Letter scores',
   analytical: 'Analytical', driving: 'Driving', amiable: 'Amiable', expressive: 'Expressive',
   points: 'pts',
+  linkProblem: 'This confirmation link has expired or was already used. If you already confirmed your email, just log in below.',
 };
 
 const ar: Record<keyof typeof en, string> = {
@@ -90,6 +91,7 @@ const ar: Record<keyof typeof en, string> = {
   distribution: 'توزيع الأنماط', dominant: 'النمط الغالب', letterScores: 'درجات الحروف',
   analytical: 'التحليلي', driving: 'القيادي', amiable: 'الودود', expressive: 'التعبيري',
   points: 'نقطة',
+  linkProblem: 'انتهت صلاحية رابط التأكيد أو سبق استخدامه. إن كنت قد أكدت بريدك بالفعل، فسجّل الدخول أدناه.',
 };
 
 export const dict = { en, ar };
