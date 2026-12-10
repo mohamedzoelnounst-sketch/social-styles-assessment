@@ -8,5 +8,5 @@ export async function GET(request: NextRequest) {
     const { error } = await createClient().auth.exchangeCodeForSession(code);
     if (!error) return NextResponse.redirect(`${origin}/start`);
   }
-  return NextResponse.redirect(`${origin}/login`);
+  return NextResponse.redirect(`${origin}/login?error=link`);
 }
